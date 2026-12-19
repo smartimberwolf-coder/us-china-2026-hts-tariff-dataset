@@ -22,6 +22,11 @@ node bin/hts-calc.mjs --search coffee
 node bin/hts-calc.mjs --list
 ```
 
+## Deep-Dive Technical Guides (`docs/`)
+- [Electric vs. Manual Coffee Grinders in 2026: The 24.5% US Tariff Gap (`8509.40` vs `8210.00`)](./docs/coffee-grinder-hts-8509-vs-8210-tariff-arbitrage.md) — [Live Calculator](https://www.nexuschinabiz.com/1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage)
+- [The 3 Biggest US-China Tariff Calculation Mistakes After July 24, 2026 (`9903.05.31`, `9903.05.86` & Sec 232)](./docs/us-china-tariff-mistakes-9903-05-31-and-section-232.md) — [Live Calculator](https://www.nexuschinabiz.com/hts-9903-05-31-china-tariff-calculator)
+- [Dog Collar HS Code (`4201.00.30`) in 2026: Exact 22.4% US Tariff & 1688 Pingyang Sourcing Guide](./docs/dog-collar-hts-4201-00-30-tariff-and-1688-sourcing.md) — [Live Calculator](https://www.nexuschinabiz.com/1688-pet-products-dog-collar-hts-4201-tariff-calculator)
+
 ## Full 60-SKU Reference Table (Updated 2026-12-19 · FX 6.71)
 
 | ID | Product | HTS Code | MFN | Sec 301 | 9903.05.31 | Sec 232 | Total | Live Tool |
