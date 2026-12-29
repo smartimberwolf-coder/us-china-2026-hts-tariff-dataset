@@ -1,9 +1,9 @@
-# 2026 US-China HTS Tariff Stacking Dataset (60 E-Commerce SKUs · MIT)
+# 2026–2027 US-China HTS Tariff Stacking Dataset (60 E-Commerce SKUs · MIT)
 
-> Structured CSV & JSON dataset + zero-dependency Node.js CLI covering **December 2026** US import tariffs on 60 top Amazon FBA, TikTok Shop US, and Shopify products sourced from China (1688.com).
+> Structured CSV & JSON dataset + zero-dependency Node.js CLI covering **2026–2027 active US import tariffs** (USITC HTS Rev 22, `9903.05.31`, `9903.05.86`, `9903.05.90`, Section 232 `9903.82.09`, and Jan 5, 2027 CBP Foreign IOR rules) on 60 top Amazon FBA, TikTok Shop US, and Shopify products sourced from China (1688.com).
 
 **Interactive Web Table & Calculators:** https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table  
-**Maintained by:** [SinoScout™ by Nexus China Biz](https://www.nexuschinabiz.com/) · Support: `smartimberwolf@gmail.com`
+**Maintained by:** [SinoScout™ by Nexus China Biz](https://www.nexuschinabiz.com/) · [Substack](https://nexuschinabiz.substack.com) · [LinkedIn](https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec) · Support: `smartimberwolf@gmail.com`
 
 ## Why This Dataset Exists
 Most public spreadsheets stopped updating before **July 24, 2026** or incorrectly double-stack Section 232 metals with heading `9903.05.31`. This dataset models the verified additive stack under **USITC HTS Rev 22** and **CBP CSMS 69326983**:
@@ -12,7 +12,7 @@ Most public spreadsheets stopped updating before **July 24, 2026** or incorrectl
 - **Exemption `9903.05.86` (U.S. Note 52(b)):** Exempts covered network/tech lines (e.g., `8517.62.00` smart rings = **7.5%**, `8471` PCs, `8517.13` smartphones, `8523.51` flash cards) from `+12.5%`.
 - **Exemption `9903.05.90` (U.S. Note 52(f)):** Exempts listed **Section 232 Annex I-B** metal derivatives (`9903.82.09`, +25% full customs value) from double-stacking `+12.5%` `9903.05.31`. Example: `7323.93.00` stainless tumblers = **27.0%**, NOT 39.5%.
 - **De Minimis Section 321:** Suspended globally August 29, 2025.
-- **Upcoming Deadline:** January 5, 2027 CBP Foreign Importer of Record CTPAT rule for DDP shipments.
+- **2027 Compliance Rule:** January 5, 2027 CBP Foreign Importer of Record & CTPAT rule (`19 CFR Part 110` / `CSMS #70652318`, ACE transition warnings through May 5, 2027).
 
 ## Quickstart CLI (Zero Dependencies)
 ```bash
@@ -23,12 +23,13 @@ node bin/hts-calc.mjs --list
 ```
 
 ## Deep-Dive Technical Guides (`docs/`)
+- [Section 232 (`9903.82.09`) vs. `9903.05.90` in 2027: Stop Overpaying 12.5% on Metal Imports](./docs/section-232-9903-82-09-vs-9903-05-90-guide.md) — [Live Savings Calculator](https://www.nexuschinabiz.com/section-232-9903-82-09-vs-9903-05-90-exemption)
 - [Jan 5, 2027 CBP Foreign Importer of Record & CTPAT Rule Guide (`19 CFR 110` / `CSMS #70652318`)](./docs/cbp-foreign-ior-ctpat-jan-5-2027-guide.md) — [Live Checker](https://www.nexuschinabiz.com/cbp-foreign-ior-ctpat-2027-checker)
-- [Electric vs. Manual Coffee Grinders in 2026: The 24.5% US Tariff Gap (`8509.40` vs `8210.00`)](./docs/coffee-grinder-hts-8509-vs-8210-tariff-arbitrage.md) — [Live Calculator](https://www.nexuschinabiz.com/1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage)
+- [Electric vs. Manual Coffee Grinders in 2027: The 24.5% US Tariff Gap (`8509.40` vs `8210.00`)](./docs/coffee-grinder-hts-8509-vs-8210-tariff-arbitrage.md) — [Live Calculator](https://www.nexuschinabiz.com/1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage)
 - [The 3 Biggest US-China Tariff Calculation Mistakes After July 24, 2026 (`9903.05.31`, `9903.05.86` & Sec 232)](./docs/us-china-tariff-mistakes-9903-05-31-and-section-232.md) — [Live Calculator](https://www.nexuschinabiz.com/hts-9903-05-31-china-tariff-calculator)
-- [Dog Collar HS Code (`4201.00.30`) in 2026: Exact 22.4% US Tariff & 1688 Pingyang Sourcing Guide](./docs/dog-collar-hts-4201-00-30-tariff-and-1688-sourcing.md) — [Live Calculator](https://www.nexuschinabiz.com/1688-pet-products-dog-collar-hts-4201-tariff-calculator)
+- [Dog Collar HS Code (`4201.00.30`) in 2027: Exact 22.4% US Tariff & 1688 Pingyang Sourcing Guide](./docs/dog-collar-hts-4201-00-30-tariff-and-1688-sourcing.md) — [Live Calculator](https://www.nexuschinabiz.com/1688-pet-products-dog-collar-hts-4201-tariff-calculator)
 
-## Full 60-SKU Reference Table (Updated 2026-12-19 · FX 6.71)
+## Full 60-SKU Reference Table (Updated 2026-12-29 · Verified for 2027 · FX 6.71)
 
 | ID | Product | HTS Code | MFN | Sec 301 | 9903.05.31 | Sec 232 | Total | Live Tool |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
