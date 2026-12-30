@@ -3,16 +3,36 @@
 > Structured CSV & JSON dataset + zero-dependency Node.js CLI covering **2026–2027 active US import tariffs** (USITC HTS Rev 22, `9903.05.31`, `9903.05.86`, `9903.05.90`, Section 232 `9903.82.09`, and Jan 5, 2027 CBP Foreign IOR rules) on 60 top Amazon FBA, TikTok Shop US, and Shopify products sourced from China (1688.com).
 
 **Interactive Web Table & Calculators:** https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table  
-**Maintained by:** [SinoScout™ by Nexus China Biz](https://www.nexuschinabiz.com/) · [Substack](https://nexuschinabiz.substack.com) · [LinkedIn](https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec) · Support: `smartimberwolf@gmail.com`
+**Maintained by:** Kevin Zhang ([SinoScout™ by Nexus China Biz](https://www.nexuschinabiz.com/) · [LinkedIn](https://www.linkedin.com/in/kevin-zhang-nexuschinabiz/) · [Substack](https://nexuschinabiz.substack.com) · Contact: `kevin@nexuschinabiz.com`)  
+**Last Checked:** `2026-12-29`
+
+## Official Sources & Last Checked
+All tariff headings, Chapter 99 rules, and compliance references in this repository were last reviewed on **December 29, 2026 (`2026-12-29`)** against the following primary U.S. government sources:
+
+- **USITC Harmonized Tariff Schedule of the United States (HTSUS):** https://hts.usitc.gov/ (Column 1 General MFN rates, Chapter 99 Subchapter III, and U.S. Note 52)
+- **U.S. Customs and Border Protection (CBP) — Cargo Systems Messaging Service (CSMS):** https://www.cbp.gov/trade/automated/cargo-systems-messaging-service (operational guidance including `CSMS #69326983` for `9903.05.31`, and `CSMS #70652318` / `CSMS #70738275` for the January 5, 2027 Foreign Importer of Record rule)
+- **CBP Rulings Online Search System (CROSS):** https://rulings.cbp.gov/ (used to sanity-check product-specific heading boundaries such as electric vs. manual kitchen appliances and textile/composite goods)
+- **USTR Section 301 Investigations (China Lists 1–4A & Forced Labor Action):** https://ustr.gov/issue-areas/enforcement/section-301-investigations (`9903.88.01–.03`, `9903.88.15`, and July 24, 2026 heading `9903.05.31`)
+- **Bureau of Industry and Security (BIS) — Section 232 Steel & Aluminum Investigations:** https://www.bis.gov/section-232-investigations (covered steel, aluminum, and copper derivatives under Annex I-B / `9903.82.09`)
+- **Federal Register (CBP Foreign IOR Interim Final Rule, `91 FR 70005` / `19 CFR Part 110`):** https://www.federalregister.gov/
+
+## Classification & Rate Verification Methodology
+Each of the 60 consumer e-commerce SKUs in [`data/us-china-hts-2026.csv`](./data/us-china-hts-2026.csv) and [`data/us-china-hts-2026.json`](./data/us-china-hts-2026.json) was checked using a repeatable 5-step process (last verified **2026-12-29**):
+
+1. **Primary 8/10-digit HTSUS classification & Column 1 MFN lookup:** Each representative product specification (material, power source, and primary function) was matched to its 8- or 10-digit HTSUS line in the published USITC HTS schedule (`hts.usitc.gov`, Rev 22) and cross-checked against public CBP CROSS rulings where product boundaries commonly diverge (for example, electric domestic grinders under `8509.40.00` vs. hand-operated mechanical grinders under `8210.00.00`, and stainless tumblers under `7323.93.00` vs. vacuum flasks under `9617.00.10`).
+2. **Legacy 2018 Section 301 China List check:** Each 8-digit subheading was checked against USTR Section 301 Lists 1–3 (`9903.88.01–.03`, `+25.0%`), List 4A (`9903.88.15`, `+7.5%`), and List 4B / unlisted lines (`0.0%`).
+3. **Chapter 99 `9903.05.31` (+12.5%) & U.S. Note 52 exemption check:** Applied the July 24, 2026 `+12.5%` surcharge per U.S. Note 52 / CBP `CSMS #69326983`, then checked line-by-line eligibility for `9903.05.86` (Note 52(b) listed tech/network lines such as `8517.62.00`, `8517.13.00`, `8471.30.01`, `8523.51.00`) and `9903.05.90` (Note 52(f) covered Section 232 articles).
+4. **Section 232 Annex I-B (`9903.82.09`, +25.0%) non-stacking check:** Checked steel and aluminum derivative SKUs (`7323.93.00`, `7323.99.90.80`, `8302.50.00.00`, `9403.20.00`) against Annex I-B coverage so `9903.82.09` (+25% full customs value) is paired with `9903.05.90` (0% `9903.05.31`) rather than double-stacked.
+5. **Additive rate calculation & scope limits:** Total rate equals `MFN + Sec 301 + 9903.05.31 (if applicable) + Sec 232 (if applicable)`, excluding formal entry fees (`0.3464%` MPF and `0.125%` Ocean HMF) unless `--mpf` is passed in the CLI. Benchmark EXW RMB/USD figures are illustrative planning midpoints sampled from Chinese 1688.com industrial-belt listings at `1 USD = 6.71 CNY`. **Not legal, tax, or customs advice:** actual duty liability depends on exact BOM composition, melt-and-pour origin, AD/CVD orders, and binding CBP rulings; confirm final entry coding with a licensed U.S. customs broker before filing CBP Form 7501.
 
 ## Why This Dataset Exists
-Most public spreadsheets stopped updating before **July 24, 2026** or incorrectly double-stack Section 232 metals with heading `9903.05.31`. This dataset models the verified additive stack under **USITC HTS Rev 22** and **CBP CSMS 69326983**:
+Most public spreadsheets stopped updating before **July 24, 2026** or incorrectly double-stack Section 232 metals with heading `9903.05.31`. This dataset models the additive stack under **USITC HTS Rev 22** and **CBP CSMS #69326983**:
 
 - **Standard post-July-24-2026 China stack:** `MFN + 2018 Sec 301 List (0% / 7.5% / 25%) + 12.5% (9903.05.31 Forced Labor)`
 - **Exemption `9903.05.86` (U.S. Note 52(b)):** Exempts covered network/tech lines (e.g., `8517.62.00` smart rings = **7.5%**, `8471` PCs, `8517.13` smartphones, `8523.51` flash cards) from `+12.5%`.
 - **Exemption `9903.05.90` (U.S. Note 52(f)):** Exempts listed **Section 232 Annex I-B** metal derivatives (`9903.82.09`, +25% full customs value) from double-stacking `+12.5%` `9903.05.31`. Example: `7323.93.00` stainless tumblers = **27.0%**, NOT 39.5%.
 - **De Minimis Section 321:** Suspended globally August 29, 2025.
-- **2027 Compliance Rule:** January 5, 2027 CBP Foreign Importer of Record & CTPAT rule (`19 CFR Part 110` / `CSMS #70652318`, ACE transition warnings through May 5, 2027).
+- **2027 Compliance Rule:** January 5, 2027 CBP Foreign Importer of Record & CTPAT rule (`19 CFR Part 110` / `CSMS #70652318` & `CSMS #70738275`, ACE transition warnings through May 5, 2027).
 
 ## Quickstart CLI (Zero Dependencies)
 ```bash
