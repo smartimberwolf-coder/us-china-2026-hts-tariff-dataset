@@ -1,34 +1,34 @@
-# Dog Collar HS Code (4201.00.30) in 2026: Exact 22.4% US Tariff + How to Find Real Pingyang Factories on 1688
+# Dog Collar HS Code (4201.00.30) in 2027: Exact 39.9% US Tariff (List 3) + How to Find Real Pingyang Factories on 1688
 
 > **Canonical Interactive Calculator:** https://www.nexuschinabiz.com/1688-pet-products-dog-collar-hts-4201-tariff-calculator  
 > **Dataset & CLI:** [`../data/us-china-hts-2026.csv`](../data/us-china-hts-2026.csv) · Run locally: `node bin/hts-calc.mjs 4201.00 --exw 22 --qty 200 --ship 2.2 --mpf`
 
-Pet gear remains one of the highest-retention Amazon FBA and TikTok Shop US niches — yet thousands of new sellers miscalculate landed margins by typing `"dog collar hs code"` into outdated 2024 tariff guides still quoting **9.9%**.
+Pet gear remains one of the highest-retention Amazon FBA and TikTok Shop US niches — yet thousands of sellers miscalculate landed margins by relying on outdated spreadsheets quoting **9.9%** or assuming Section 301 List 4A (7.5%).
 
-As of December 2026, dog collars, leashes, and no-pull tactical harnesses imported from China classify under **US HTS `4201.00.30`** (*saddlery and harness for any animal*) and pay **22.4% combined US duty** — more than double the old rate.
+Per **USITC 2026 HTS Revision 24** and **CBP CROSS ruling `N325431`**, dog collars, leashes, and no-pull tactical harnesses imported from China classify under **US HTS `4201.00.30`** (*saddlery and harness for any animal*), fall on **Section 301 List 3 (`9903.88.03`, +25.0%)**, and pay **39.9% combined US duty** after the July 24, 2026 forced-labor surcharge (`9903.05.31`, +12.5%).
 
 Run your exact FOB/EXW quote, box weight, and freight mode here: [SinoScout Dog Collar HTS 4201.00.30 Tariff Calculator](https://www.nexuschinabiz.com/1688-pet-products-dog-collar-hts-4201-tariff-calculator).
 
-## Exact December 2026 Dog Collar Duty Breakdown
+## Exact 2026–2027 Dog Collar Duty Breakdown
 
 Whether made of heavy-duty nylon cordura, waterproof biothane, neoprene padding, or leather, passive animal restraint collars and leashes clear under **`4201.00.30`**:
 
 - **Column 1 MFN Base:** **2.4%**
-- **2018 Section 301 List 4A (`9903.88.15`):** **7.5%**
+- **2018 Section 301 List 3 (`9903.88.03`, per CBP `N325431`):** **+25.0%**
 - **July 24, 2026 Forced Labor (`9903.05.31`):** **+12.5%**
-- **Total Active Duty (CN Origin):** **22.4%** *(+ ~0.47% MPF/HMF on formal ocean entries)*
+- **Total Active Duty (CN Origin):** **39.9%** *(+ ~0.47% MPF/HMF on formal ocean entries)*
 
-**Critical Bundling Warning:** Do **not** pack standalone zippered poop-bag pouches (`4202.92.91` = **37.6%**) or novelty fleece pet apparel (`6114/6211` = **35%+**) without itemizing unit values separately on the commercial invoice. Meanwhile, passive silicone AirTag pockets sewn directly onto a nylon collar normally stay under `4201.00.30` (22.4%) — saving 15%+ versus misclassifying them as luggage/cases.
+**Critical Bundling Warning:** Do **not** pack standalone zippered poop-bag pouches (`4202.92.31` / `4202.92.91` = **55.1%** under List 3 `9903.88.03` per CBP `N339255`) or novelty fleece pet apparel (`6114/6211`) without itemizing unit values separately on the commercial invoice. Passive silicone AirTag pockets sewn directly onto a nylon collar normally stay under `4201.00.30` (39.9%) — saving 15%+ versus misclassifying them as luggage/cases (`4202`).
 
-## Unit Economics: How to Absorb 22.4% Without Raising Retail Price
+## Unit Economics: How to Absorb 39.9% Without Raising Retail Price
 
 Compare direct **Pingyang (Wenzhou)** factory sourcing versus English-facing Alibaba/AliExpress resellers on a 200-unit tactical collar & harness launch (@ **6.71 CNY/USD**, $27.99 retail):
 
 - **1688 Direct EXW:** **¥22.00** ($3.28 USD)
-- **US Customs Duty (22.4%):** **$0.73 / unit** *(only $0.41 more than pre-July-24!)*
+- **US Customs Duty (39.9%):** **$1.31 / unit** *(vs. $0.90 pre-July-24 baseline of 27.4%)*
 - **Matson Sea DDP (0.35 kg @ $2.20/kg) + $0.57 3PL:** **$1.34 / unit**
-- **Doorstep Landed Cost:** **$5.35 / unit** (vs. **$10.80+** reseller price before freight!)
-- Switching from Air DDP ($5.80/kg) to Matson Sea DDP ($2.20/kg) saves **$1.26 per unit** — more than 3× the entire July 2026 tariff increase.
+- **Doorstep Landed Cost:** **$5.93 / unit** (vs. **$10.80+** reseller price before freight!)
+- Switching from Air DDP ($5.80/kg) to Matson Sea DDP ($2.20/kg) saves **$1.26 per unit** — nearly offsetting the entire 39.9% US customs duty!
 
 ## Finding Real Pingyang Factories on 1688 (Skip Guangzhou Resellers)
 

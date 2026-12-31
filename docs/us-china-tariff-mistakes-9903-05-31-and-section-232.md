@@ -11,11 +11,11 @@ Simulate any invoice value against active December 2026 law here: [SinoScout HTS
 
 ## Mistake #1: Using Pre-July-24 Rates Missing `9903.05.31` (+12.5%)
 
-Legacy spreadsheets still show sunglasses (`9004.10.00`) at 9.5%, dog collars (`4201.00.30`) at 9.9%, and travel backpacks (`4202.92.31`) at 25.1%. Every single one of those numbers is missing the **+12.5%** `9903.05.31` layer:
+Legacy spreadsheets still show sunglasses (`9004.10.00`) at 9.5%, dog collars (`4201.00.30`) at 27.4%, and travel backpacks (`4202.92.31`) at 42.6%. Every single one of those numbers is missing the **+12.5%** `9903.05.31` layer:
 
 - **Sunglasses (`9004.10.00`):** 2.0% MFN + 7.5% List 4A + 12.5% `9903.05.31` = **22.0%** (not 9.5%)
-- **Dog Collars (`4201.00.30`):** 2.4% MFN + 7.5% List 4A + 12.5% `9903.05.31` = **22.4%** (not 9.9%)
-- **Travel Backpacks (`4202.92.31`):** 17.6% MFN + 7.5% List 4A + 12.5% `9903.05.31` = **37.6%** (not 25.1%)
+- **Dog Collars (`4201.00.30`):** 2.4% MFN + 25.0% List 3 (`9903.88.03`, per CBP `N325431`) + 12.5% `9903.05.31` = **39.9%** (not 27.4%)
+- **Travel Backpacks (`4202.92.31`):** 17.6% MFN + 25.0% List 3 (`9903.88.03`, per CBP `N339255`) + 12.5% `9903.05.31` = **55.1%** (not 42.6%)
 - **Synthetic Yoga Leggings (`6104.63.20`):** 28.2% MFN + 7.5% List 4A + 12.5% `9903.05.31` = **48.2%** (not 35.7%)
 
 On a $10,000 customs invoice, omitting `9903.05.31` leaves a **$1,250 surprise CBP bill** right at the port.
@@ -26,10 +26,10 @@ This is where even experienced importers overpay or kill winning products on the
 
 Look at three real-world stainless steel and aluminum SKUs:
 
-| Product | HTS Code | Wrong (Double-Stacked) | Correct Dec 2026 Stack |
+| Product | HTS Code | Wrong (Double-Stacked) | Correct USITC Rev 24 Stack |
 | :--- | :--- | :--- | :--- |
-| CNC Aluminum Laptop Stand | `8302.50.00.00` | 37.5% | **25.0%** (`0% + 25% 9903.82.09 + 0% .90`) |
-| 304 Stainless Tumbler / Kettle | `7323.93.00` | 39.5% | **27.0%** (`2% + 25% 9903.82.09 + 0% .90`) |
+| CNC Aluminum Laptop Stand | `8302.50.00.00` | 62.5% | **50.0%** (`0% + 25% List 3 + 25% 9903.82.09 + 0% .90`) |
+| 304 Stainless Tumbler / Kettle | `7323.93.00` | 39.5% | **27.0%** (`2% + 0% List 4B + 25% 9903.82.09 + 0% .90`) |
 | Magnetic Steel Spice Rack | `7323.99.90.80` | 65.9% | **53.4%** (`3.4% + 25% List 3 + 25% .09 + 0% .90`) |
 
 Compare full metal-derivative rules in our [Section 232 (`9903.82.09`) vs `9903.05.90` Guide](https://www.nexuschinabiz.com/section-232-9903-82-09-vs-9903-05-90-exemption).
@@ -38,10 +38,10 @@ Compare full metal-derivative rules in our [Section 232 (`9903.82.09`) vs `9903.
 
 Heading `9903.05.86` carves out specific high-priority technology and electronics lines from `9903.05.31`:
 
-- **Smart Rings & BLE Wearables (`8517.62.00`):** 0.0% MFN + 7.5% List 4A + **0.0% (`9903.05.86`)** = **7.5% total** — saving **23.5%** versus fashion jewelry (`7117.19.90` = 31.0%)!
-- **Smartphones (`8517.13.00`), Computers (`8471`), Flash Cards (`8523.51.00`):** Exempt from the +12.5% forced-labor surcharge.
+- **Smart Rings & BLE Wearables (`8517.62.00.90`):** 0.0% MFN + 7.5% List 4A (`9903.88.15`) + **0.0% (`9903.05.86`)** = **7.5% total** — saving **23.5%** versus fashion jewelry (`7117.19.90` = 31.0%)! *(Note: `8517.62.00.10`/`.20` modems/routers fall under `9903.88.04` at 25%.)*
+- **Smartphones (`8517.13.00`), Computers (`8471.30.01`), Flash Cards (`8523.51.00`, 7.5% List 4A):** Exempt from the +12.5% forced-labor surcharge under `9903.05.86`.
 
-*Remember:* To defend `8517.62.00` on smart rings, always print the Bluetooth chipset, PPG optical sensor model, and mobile app sync telemetry directly on your commercial invoice.
+*Remember:* To defend `8517.62.00.90` on smart rings, always print the Bluetooth chipset, PPG optical sensor model, and mobile app sync telemetry directly on your commercial invoice.
 
 ## Don't Forget January 5, 2027 (CBP Foreign IOR / CTPAT Rule)
 
